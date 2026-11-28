@@ -28,7 +28,7 @@ Depois abra no navegador (tecla `w`), no emulador Android (tecla `a`) ou no Expo
 
 ## Questao 2 - Avaliacoes no Firebase
 
-- ID do meu projeto Firebase:
+- ID do meu projeto Firebase: catalogo-prova-elvis
 
 ## Questao 3 - Credenciais fora do GitHub
 
