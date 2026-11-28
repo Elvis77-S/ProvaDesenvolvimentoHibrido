@@ -1,0 +1,10 @@
+node_modules/
+.expo/
+dist/
+web-build/
+*.log
+.expo-web.log
+.claude/
+
+# Credenciais do Firebase (Questao 3) - nunca versionar
+src/services/firebaseConfig.js

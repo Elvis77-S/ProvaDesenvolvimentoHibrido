@@ -14,9 +14,11 @@ export default function DetalheScreen({ route }) {
     listarAvaliacoes(produtoId).then(setAvaliacoes);
 
     // atualiza o preco enquanto a tela esta aberta
-    setInterval(() => {
+    const intervalId = setInterval(() => {
       buscarProduto(produtoId).then(setProduto);
     }, INTERVALO_ATUALIZACAO);
+
+    return () => clearInterval(intervalId);
   }, [produtoId]);
 
   if (!produto) return <ActivityIndicator style={styles.container} />;
