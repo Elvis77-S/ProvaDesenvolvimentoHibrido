@@ -6,8 +6,8 @@ A equipe saiu e o app nao roda mais.
 
 ## Aluno
 
-- Nome:
-- Matricula:
+- Nome: Elvis Kaiky Alves da Silva
+- Matricula: 1250109010
 
 ## Como rodar
 
